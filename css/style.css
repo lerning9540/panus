@@ -323,6 +323,16 @@ footer {
 }
 
 /* หน้ารายละเอียดร้าน */
+.map iframe {
+  display: block;
+  width: 100%;
+  height: 320px;
+  border: 0;
+  background-color: var(--light-green);
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
 .detail {
   max-width: 800px;
 }
