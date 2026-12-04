@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://singular-piroshki-d7060f.netlify.app/sitemap.xml
+Sitemap: https://lerning9540.github.io/panus/sitemap.xml
