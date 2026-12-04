@@ -282,6 +282,22 @@ footer {
   font-size: 15px;
 }
 
+/* การ์ดสถานที่ กดเข้าไปดูรายละเอียดได้ */
+.place {
+  display: block;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.place .more {
+  color: var(--green);
+}
+
+.highlight ul {
+  margin: 4px 0 10px;
+  padding-left: 22px;
+}
+
 /* ร้านอาหาร */
 .shops {
   display: grid;
@@ -338,7 +354,7 @@ footer {
 }
 
 .back {
-  display: inline-block;
+  display: block;
   margin-bottom: 20px;
   text-decoration: none;
 }
@@ -350,6 +366,10 @@ footer {
   object-fit: cover;
   border-radius: 12px;
   margin-bottom: 20px;
+}
+
+.detail-img.no-img {
+  display: flex;
 }
 
 .detail h1 {
