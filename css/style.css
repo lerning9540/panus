@@ -352,15 +352,51 @@ footer {
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
 }
 
 .gallery img {
   width: 100%;
-  height: 180px;
+  height: 300px;
   object-fit: cover;
   border-radius: 8px;
+  cursor: zoom-in;
+}
+
+.gallery img:first-child {
+  grid-column: span 2;
+  height: 400px;
+}
+
+.gallery img:hover {
+  opacity: 0.85;
+}
+
+/* กล่องดูรูปเต็มจอ */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.85);
+  cursor: zoom-out;
+}
+
+.lightbox img {
+  max-width: 92%;
+  max-height: 90vh;
+  border-radius: 8px;
+}
+
+.lightbox span {
+  position: absolute;
+  top: 14px;
+  right: 24px;
+  color: white;
+  font-size: 36px;
 }
 
 .note {
@@ -418,7 +454,13 @@ footer {
     height: 240px;
   }
 
-  .gallery img {
-    height: 100px;
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery img,
+  .gallery img:first-child {
+    grid-column: auto;
+    height: 240px;
   }
 }

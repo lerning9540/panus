@@ -15,3 +15,19 @@ document.querySelectorAll('.menu a').forEach(link => {
     link.classList.add('active');
   }
 });
+
+// กดรูปในแกลเลอรีเพื่อดูรูปใหญ่ กดที่ไหนก็ได้หรือกด Esc เพื่อปิด
+document.querySelectorAll('.gallery img').forEach(img => {
+  img.addEventListener('click', () => {
+    const box = document.createElement('div');
+    box.className = 'lightbox';
+    box.innerHTML = '<span>&times;</span><img src="' + img.src + '" alt="' + img.alt + '">';
+    box.addEventListener('click', () => box.remove());
+    document.body.appendChild(box);
+  });
+});
+
+document.addEventListener('keydown', e => {
+  const box = document.querySelector('.lightbox');
+  if (e.key == 'Escape' && box) box.remove();
+});
