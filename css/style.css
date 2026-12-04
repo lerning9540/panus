@@ -114,6 +114,12 @@ section {
   padding: 100px 0;
 }
 
+.banner.home {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)),
+    url("../images/place/panus.jpg") center / cover;
+}
+
 .banner h1 {
   font-size: 40px;
   margin-top: 0;
